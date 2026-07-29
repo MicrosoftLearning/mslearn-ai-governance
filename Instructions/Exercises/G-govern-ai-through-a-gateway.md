@@ -22,6 +22,8 @@ Labfiles/G-govern-ai-through-a-gateway/setup/check_env.py.
 
 # Govern AI models and agents through an API gateway
 
+**Difficulty** ▰▰▰▰▱ **L400**  (filled bars out of 5; **L100** beginner → **L500** expert)
+
 When every team in an enterprise wants to use generative AI, the hard problem isn't calling a
 model — it's *governing* those calls: controlling who can use which model, capping spend,
 masking sensitive data, and proving what happened. In this lab you deploy the **Citadel AI
@@ -114,13 +116,13 @@ any **Optional** tasks that interest you. The full lab, including all optional t
 
 | Section | Task | Difficulty | Time |
 | --- | --- | --- | --- |
-| **Core** | [Task 1 – Onboard AI backends and call the Universal LLM API](G1-onboard-backends-and-universal-llm-api.md) | ★★☆ | ~25 min |
-| **Core** | [Task 2 – Enforce access contracts with model RBAC and quotas](G2-enforce-access-contracts.md) | ★★☆ | ~20 min |
-| **Core** | [Task 3 – Observe usage, cost, and throttling](G3-observe-usage-and-cost.md) | ★☆☆ | ~20 min |
-| *Optional* | [Task 4 – Protect sensitive data with PII policies](G4-protect-data-with-pii-policies.md) | ★★☆ | ~25 min |
-| *Optional* | [Task 5 – Govern agent frameworks and the Unified AI API](G5-govern-agent-frameworks-and-unified-ai-api.md) | ★★★ | ~35 min |
-| *Optional* | [Task 6 – Publish and govern a hosted agent and an A2A endpoint](G6-publish-hosted-agent-and-a2a.md) | ★★★ | ~40 min |
-| *Optional* | [Task 7 – Publish and govern an HR MCP server through APIM](G7-publish-hr-mcp-via-apim.md) | ★★★ | ~40 min |
+| **Core** | [Task 1 – Onboard AI backends and call the Universal LLM API](G1-onboard-backends-and-universal-llm-api.md) | ▰▰▰▱▱ L300 | ~25 min |
+| **Core** | [Task 2 – Enforce access contracts with model RBAC and quotas](G2-enforce-access-contracts.md) | ▰▰▰▱▱ L300 | ~20 min |
+| **Core** | [Task 3 – Observe usage, cost, and throttling](G3-observe-usage-and-cost.md) | ▰▰▱▱▱ L200 | ~20 min |
+| *Optional* | [Task 4 – Protect sensitive data with PII policies](G4-protect-data-with-pii-policies.md) | ▰▰▰▱▱ L300 | ~25 min |
+| *Optional* | [Task 5 – Govern agent frameworks and the Unified AI API](G5-govern-agent-frameworks-and-unified-ai-api.md) | ▰▰▰▰▱ L400 | ~35 min |
+| *Optional* | [Task 6 – Publish and govern a hosted agent and an A2A endpoint](G6-publish-hosted-agent-and-a2a.md) | ▰▰▰▰▱ L400 | ~40 min |
+| *Optional* | [Task 7 – Publish and govern an HR MCP server through APIM](G7-publish-hr-mcp-via-apim.md) | ▰▰▰▰▱ L400 | ~40 min |
 
 > ⏳ **Deployment dominates the clock.** The one-time `azd up` (plus the spoke script) in
 > [Getting started](G0-getting-started.md) takes about **30–45 minutes** and is a prerequisite
