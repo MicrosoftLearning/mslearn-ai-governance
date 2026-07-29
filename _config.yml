@@ -4,6 +4,7 @@ exclude:
   - .github/
 include:
   - workshop/
+  - Instructions/Exercises/
 header_pages:
   - index.html
 author: Microsoft Learning

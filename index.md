@@ -10,7 +10,7 @@ This site hosts the lab instructions for deploying and validating the Citadel AI
 
 ## Start Here
 
-- [Open the Hands-On Lab Guide](lab/)
+- [Open the Hands-On Lab Guide]({% link Instructions/Exercises/G-govern-ai-through-a-gateway.md %})
 
 ## Repository Links
 
